@@ -17,8 +17,8 @@
 * [EnableLogs](#enablelogs)
 * [ShowHealth](#showhealth)
 * [TypesData](#typesdata)
-* [Шрифты](#Шрифты)
-* [Помощь в настройке](#Помощь-в-настройке)
+* [Fonts](#fonts)
+* [Get help](#get-help)
 
 ## MapID
 
@@ -155,7 +155,7 @@
 **Описание**: См. [[Структура "Type"]](https://github.com/Wani4ka/GModQuests/wiki/Structure)
 
 
-## Шрифты
+## Fonts
 
 **Формат**: несколько выражений вида `surface.CreateFont('fontName', {...})`
 
@@ -165,5 +165,5 @@
 
 ---
 
-## Помощь в настройке
-Если вы застряли с настройкой конфига или что-то сломалось, откройте [Issue](https://github.com/Wani4ka/GModQuests/issues), и вам помогут.
+## Get help
+> Если вы застряли с настройкой конфига или что-то сломалось, откройте [Issue](https://github.com/Wani4ka/GModQuests/issues), и вам помогут.
