@@ -7,4 +7,4 @@
 * **[🏗️ Установка](https://github.com/Wani4ka/GModQuests/wiki/Setup)** **(начать здесь)**
 * **[🔧 Конфигурация](https://github.com/Wani4ka/GModQuests/wiki/Configuration)**
 * **[❓ FAQ](https://github.com/Wani4ka/GModQuests/wiki/FAQ)**
-* **[💬 Локализация](https://github.com/JustArchiNET/GModQuests/wiki/Localization)**
+* **[💬 Локализация](https://github.com/Wani4ka/GModQuests/wiki/Localization)**
