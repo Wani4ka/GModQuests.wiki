@@ -6,6 +6,6 @@
 * **[🏡 Главная](https://github.com/Wani4ka/GModQuests/wiki/Home)**
 * **[🏗️ Установка](https://github.com/Wani4ka/GModQuests/wiki/Setup)** **(начать здесь)**
 * **[🔧 Настройка](https://github.com/Wani4ka/GModQuests/wiki/Configuration)**
-* **[🔮 Структура "Type"](https://github.com/Wani4ka/GModRequests/wiki/Structure)
+* **[🔮 Структура "Type"](https://github.com/Wani4ka/GModRequests/wiki/Structure)**
 * **[💬 Локализация](https://github.com/Wani4ka/GModQuests/wiki/Localization)**
 * **[❓ FAQ](https://github.com/Wani4ka/GModQuests/wiki/FAQ)**
