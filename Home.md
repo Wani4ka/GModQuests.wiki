@@ -1,1 +1,1 @@
-Welcome to the GModQuests wiki!
+Добро пожаловать на вики!
