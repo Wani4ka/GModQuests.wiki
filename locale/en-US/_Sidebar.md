@@ -1,4 +1,4 @@
-| [![ru-RU](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/ru.png)](https://github.com/Wani4ka/GModQuests/wiki/Home) | [![en-US](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png)](https://github.com/Wani4ka/GModQuests/wiki/Home-en-US) |
+| [![ru-RU](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/ru.png)](https://github.com/Wani4ka/GModQuests/wiki/Home) | [![en-US](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/gb.png)](https://github.com/Wani4ka/GModQuests/wiki/Home-en-US) |
 | --- | --- |
 
 ***
