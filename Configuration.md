@@ -2,6 +2,8 @@
 
 На этой странице подробно описан каждый редактируемый параметр в файле `lua/autorun/config.lua`. Стандартную версию конфига можно взять [здесь](https://raw.githubusercontent.com/Wani4ka/GModQuests/dev/_src/lua/autorun/config.lua).
 
+> Если вы застряли с настройкой конфига или что-то сломалось, откройте [Issue](https://github.com/Wani4ka/GModQuests/issues), и вам помогут.
+
 * [MapID](#mapid)
 * [EnableFlashlight](#enableflashlight)
 * [EnableDamage](#enabledamage)
@@ -17,8 +19,7 @@
 * [EnableLogs](#enablelogs)
 * [ShowHealth](#showhealth)
 * [TypesData](#typesdata)
-* [Fonts](#fonts)
-* [Get help](#get-help)
+* [surface.CreateFont](#surfacecreatefont)
 
 ## MapID
 
@@ -155,15 +156,10 @@
 **Описание**: См. [[Структура "Type"]](https://github.com/Wani4ka/GModQuests/wiki/Structure)
 
 
-## Fonts
+## surface.CreateFont
 
 **Формат**: несколько выражений вида `surface.CreateFont('fontName', {...})`
 
 **Значение в стандартной версии**: `surface.CreateFont('postsoviet', {...})`
 
 **Описание**: Каждый тип требует указывать название шрифта, которое передается первым аргументом (например, `postsoviet` в стандартной версии). В фигурных скобках указываются параметры шрифта: название шрифта из файла, размер, жирность, сделать ли его курсивным, подчеркнуть ли и т.д. *Обязательно указывайте строку `extended = true`, если хоть одна строка имеет буквы, отличные от английских*. Размер рекомендуется делать зависящим от ширины экрана. В примере это 1/50 ширины экрана, т.е. `ScrW() / 50`. См. [[описание функции]](https://wiki.facepunch.com/gmod/surface.CreateFont).
-
----
-
-## Get help
-> Если вы застряли с настройкой конфига или что-то сломалось, откройте [Issue](https://github.com/Wani4ka/GModQuests/issues), и вам помогут.
