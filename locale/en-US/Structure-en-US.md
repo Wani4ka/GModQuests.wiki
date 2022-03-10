@@ -1,26 +1,26 @@
-# Структура Type
+# Type structure
 
-При отправке текста игроку на экран нужно иметь довольно много дополнительной информации. Какого цвета должен быть текст? Каким шрифтом его нужно отправить? Где он должен располагаться на экране? Причем зачастую требуется, чтобы эти при отправке другого текста ответы были бы такими же. Для того, чтобы избежать ненужных повторений при создании карты, скрипт имеет архитектуру, предусматривающую отправку *названия типа* сообщения, вместо всех этих характеристик. Тип можно представить как некий шаблон или канал. На этой странице подробно описана вся информация об этой структуре.
+When sending text to the player on the screen, you need to have quite a lot of additional information. What color should the text be? What font should you send it in? Where should it be located on the screen? Moreover, it is often required that these responses would be the same when sending another text. In order to avoid unnecessary repetitions when creating a map, the script has an architecture that provides for sending *the name of the type* of the message, instead of all these characteristics. The type can be represented as a kind of template or channel. This page describes in detail all the information about this structure.
 
-## Примеры типов сообщений
-Когда нужно создавать новый тип сообщений?
-1. Когда вы хотите отправить текст в другое место, отличное от других типов
-2. Когда вы хотите использовать цвет, который еще не используется в других типах
-3. Когда вы хотите изменить шрифт сообщения: использовать другой шрифт, изменить его размер, сделать курсивным или подчеркнутым.
+## Examples of message types
+When do you need to create a new message type?
+1. When you want to send a text to another location other than other types
+2. When you want to use a color that is not already used in other types
+3. When you want to change the font of a message: use a different font, change its size, make it italicized or underlined.
 
-Если хотя бы один из пунктов выше справедлив -- вам нужно создавать новый тип сообщений.
+If at least one of the points above is true, you need to create a new type of message.
 
-### Пример 1. Слова главного героя
-Могут располагаться в нижней части экрана, иметь желтый цвет.
+### Example 1. The words of the main character
+They can be located at the bottom of the screen, have a yellow color.
 
-### Пример 2. Мысли главного героя
-Могут располагаться в нижней части экрана (но чуть выше, чем слова), иметь желтый цвет, курсив.
+### Example 2. Thoughts of the main character
+They can be located at the bottom of the screen (but slightly higher than the words), have a yellow color, italics.
 
-### Пример 3. Содержимое записок
-Могут располагаться чуть ниже курсора, иметь белый цвет, шрифт Times New Roman.
+### Example 3. Contents of notes
+They can be located just below the cursor, have a white color, Times New Roman font.
 
-### Стандартный конфиг
-В файле `lua/autorun/config.yml` найдите строку `MapConfig.TypesData = {`. Здесь регистрируется список всех типов сообщений. В стандартном конфиге он выглядит так:
+### Default config
+In the `lua/autorun/config.lua` file, find the line 'MapConfig.TypesData = {`. A list of all types of messages is registered here. In the standard config it looks like this:
 ```lua
 MapConfig.TypesData = {
 	[0] = {
@@ -47,35 +47,34 @@ MapConfig.TypesData = {
 }
 ```
 
-Разберем этот участок кода детально:
-1. Тип сообщения *0*:
-    * Сообщения этого типа могут располагаться по высоте не выше середины экрана (`screenHeight / 2`);
-    * Сообщения этого типа имеют цвет ![](https://gist.github.com/Wani4ka/3e6b22ef42890faa01797a8ac52bbe46/raw/47b7343ad89240693db8813e6037cdb0edfaca3f/white.svg)`255, 255, 255` в палитре RGB;
-    * Сообщения этого типа имеют ([определенный ниже в конфиге](https://github.com/Wani4ka/GModQuests/wiki/Configuration#surfacecreatefont)) шрифт `psoviet`.
-2. Тип сообщения *-1*:
-    *  Сообщения этого типа могут располагаться по высоте не выше ~71% экрана, считая сверху (см. [пояснение](https://i.imgur.com/EVtqy7S.jpeg)) (`screenHeight / 1.4`);
-    * Сообщения этого типа имеют цвет ![](https://gist.github.com/Wani4ka/3e6b22ef42890faa01797a8ac52bbe46/raw/17062ffcde2fae1078edc8e96a46b846433e968e/yellow.svg)`255, 205, 0` в палитре RGB;
-    * Сообщения этого типа имеют ([определенный ниже в конфиге](https://github.com/Wani4ka/GModQuests/wiki/Configuration#surfacecreatefont)) шрифт `psoviet`.
-3. Тип сообщения *2*:
-    * Сообщения этого типа могут располагаться по высоте не выше середины экрана (`screenHeight / 2`);
-    * Сообщения этого типа имеют цвет ![](https://gist.github.com/Wani4ka/3e6b22ef42890faa01797a8ac52bbe46/raw/17062ffcde2fae1078edc8e96a46b846433e968e/yellow.svg)`255, 205, 0` в палитре RGB;
-    * Сообщения этого типа имеют ([определенный ниже в конфиге](https://github.com/Wani4ka/GModQuests/wiki/Configuration#surfacecreatefont)) шрифт `psoviet`.
+Let's analyze this section of the code in detail:
+1. Message type *0*:
+    * Messages of this type can be positioned no higher than the middle of the screen (`screenHeight / 2`);
+    * Messages of this type have a ![](https://gist.github.com/Wani4ka/3e6b22ef42890faa01797a8ac52bbe46/raw/47b7343ad89240693db8813e6037cdb0edfaca3f/white.svg)`255, 255, 255` color in the RGB palette;
+    * Messages of this type have ([defined below in the config](https://github.com/Wani4ka/GModQuests/wiki/Configuration#surfacecreatefont)) font called `psoviet`.
+2. Message type *-1*:
+    *  Messages of this type can be positioned no higher than ~71% of the screen, counting from the top (see [explanation](https://i.imgur.com/EVtqy7S.jpeg)) (`screenHeight / 1.4`);
+    * Messages of this type have a ![](https://gist.github.com/Wani4ka/3e6b22ef42890faa01797a8ac52bbe46/raw/17062ffcde2fae1078edc8e96a46b846433e968e/yellow.svg)`255, 205, 0` color in the RGB palette;
+    * Messages of this type have ([defined below in the config](https://github.com/Wani4ka/GModQuests/wiki/Configuration#surfacecreatefont)) font called `psoviet`.
+3. Message type *2*:
+    * Messages of this type can be positioned no higher than the middle of the screen (`screenHeight / 2`);
+    * Messages of this type have a ![](https://gist.github.com/Wani4ka/3e6b22ef42890faa01797a8ac52bbe46/raw/17062ffcde2fae1078edc8e96a46b846433e968e/yellow.svg)`255, 205, 0` color in the RGB palette;
+    * Messages of this type have ([defined below in the config](https://github.com/Wani4ka/GModQuests/wiki/Configuration#surfacecreatefont)) font called `psoviet`.
 
-На карте `quest_postsoviet_yard` тип *0* имеет содержание газет, записок и писем.
-<details><summary>Фото</summary>
-
+On the `quest_postsoviet_yard` map, the contents of newspapers, notes and letters have type *0*.
+<details><summary>Photo</summary>
 ![](https://i.imgur.com/odzLJ87.jpg)
 
 </details>
 
-Тип *-1* имеют фразы (или мысли) главного героя.
-<details><summary>Фото</summary>
+Phrases (or thoughts) of the main character have type *-1*.
+<details><summary>Photo</summary>
 
 ![](https://i.imgur.com/CjblRnO.jpg)
 
 </details>
 
-Тип *2* имеет послание от авторов после завершения квеста.
+A message from the authors after completing the quest has type *2*.
 <details><summary>Фото</summary>
 
 ![](https://i.imgur.com/vmWPsSk.jpg)
