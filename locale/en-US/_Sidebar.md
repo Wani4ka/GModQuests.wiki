@@ -3,8 +3,7 @@
 
 ***
 
-* **[🏡 Home](https://github.com/Wani4ka/GModQuests/wiki/Home)**
-* **[🏗️ Setup](https://github.com/Wani4ka/GModQuests/wiki/Setup)** **(start here)**
-* **[🔧 Configuration](https://github.com/Wani4ka/GModQuests/wiki/Configuration)**
-* **[❓ FAQ](https://github.com/Wani4ka/GModQuests/wiki/FAQ)**
-* **[💬 Localization](https://github.com/Wani4ka/GModQuests/wiki/Localization)**
+* **[🏗️ Setup](https://github.com/Wani4ka/GModQuests/wiki/Setup-en-US)** **(start here)**
+* **[🔧 Configuration](https://github.com/Wani4ka/GModQuests/wiki/Configuration-en-US)**
+* **[❓ FAQ](https://github.com/Wani4ka/GModQuests/wiki/FAQ-en-US)**
+* **[💬 Localization](https://github.com/Wani4ka/GModQuests/wiki/Localization-en-US)**
