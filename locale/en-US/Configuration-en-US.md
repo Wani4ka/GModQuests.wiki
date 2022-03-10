@@ -1,8 +1,8 @@
-# Настройка
+# Configuration
 
-На этой странице подробно описан каждый редактируемый параметр в файле `lua/autorun/config.lua`. Стандартную версию конфига можно взять [здесь](https://raw.githubusercontent.com/Wani4ka/GModQuests/dev/_src/lua/autorun/config.lua).
+This page describes in detail each editable parameter in the `lua/autorun/config.lua` file. The default version of the config can be downloaded from [here](https://raw.githubusercontent.com/Wani4ka/GModQuests/dev/_src/lua/autorun/config.lua).
 
-> Если вы застряли с настройкой конфига или что-то сломалось, откройте [Issue](https://github.com/Wani4ka/GModQuests/issues), и вам помогут.
+> In case you are stuck with config settings or something is broken, open an [Issue](https://github.com/Wani4ka/GModQuests/issues), and you will get help.
 
 * [MapID](#mapid)
 * [EnableFlashlight](#enableflashlight)
@@ -23,143 +23,143 @@
 
 ## MapID
 
-**Формат**: `'строка'`
+**Type**: `'string'`
 
-**Значение в стандартной версии**: `'quest_postsoviet_yard'`
+**Value in the default version**: `'quest_postsoviet_yard'`
 
-**Описание**: Название карты, в комплекте с которой идет аддон. Если по какой-то причине игра загрузит карту с иным названием, аддон не будет работать.
+**Description**: The name of the map that the script comes with. If for some reason the game loads a map with a different name, the script will not work.
 
 
 ## EnableFlashlight
 
-**Формат**: `true` или `false`
+**Type**: `true` or `false`
 
-**Значение в стандартной версии**: `false`
+**Value in the default version**: `false`
 
-**Описание**: Если установлено значение `false`, то игрок не сможет включить фонарик.
+**Description**: If set to 'false`, players won't be able to turn on the flashlight.
 
 
 ## EnableDamage
 
-**Формат**: `true` или `false`
+**Type**: `true` or `false`
 
-**Значение в стандартной версии**: `false`
+**Value in the default version**: `false`
 
-**Описание**: Если установлено значение `false`, то игрок не будет получать никакого урона. Рекомендуется значение `false` для карт, на которых трата здоровья не задумана по сюжету.
+**Description**: If set to 'false`, players won't receive any damage. The value `false` is recommended for maps where damage is not conceived according to the plot.
 
 
 ## EnableFallDamage
 
-**Формат**: `true` или `false`
+**Type**: `true` or `false`
 
-**Значение в стандартной версии**: `false`
+**Value in the default version**: `false`
 
-**Описание**: Если установлено значение `false`, то игрок не будет получать урона от падения с большой высоты. Также отключает звук ломания ноги при падении.
+**Описание**: If set to 'false`, players won't receive damage from falling from a great height. Also disables the sound of breaking a leg when falling.
 
 
 ## StripWeapons
 
-**Формат**: `true` или `false`
+**Type**: `true` or `false`
 
-**Значение в стандартной версии**: `true`
+**Value in the default version**: `true`
 
-**Описание**: Если установлено значение `true`, то игрок не получит стандартное оружие, выдаваемое гейммодом (для Sandbox это физган, гравган, тулган, пистолет и т.д.)
+**Description**: If set to `true`, players won't receive the standard weapon issued by the game mode (for Sandbox, this is a physgun, gravity gun, toolgun, pistol, etc.)
 
 
 ## PlayerWalkSpeed
 
-**Формат**: число не меньше `7`
+**Type**: number greater than `7`
 
-**Значение в стандартной версии**: `100`
+**Value in the default version**: `100`
 
-**Описание**: Скорость, с которой игрок будет передвигаться, если не будет зажимать Alt, Shift или Ctrl. В Sandbox это равно `200`.
+**Description**: The speed at which players will move if they don't hold down Alt, Shift or Ctrl. In Sandbox, this is equal to `200`.
 
 
 ## PlayerSlowWalkSpeed
 
-**Формат**: число не меньше `7`
+**Type**: number greater than `7`
 
-**Значение в стандартной версии**: `50`
+**Value in the default version**: `50`
 
-**Описание**: Скорость, с которой игрок будет передвигаться, если зажмет Alt. В Sandbox это равно `100`.
+**Description**: The speed at which players will move if they press Alt. In Sandbox, this is equal to `100`.
 
 
 ## PlayerRunSpeed
 
-**Формат**: число не меньше `7`
+**Type**: number greater than `7`
 
-**Значение в стандартной версии**: `160`
+**Value in the default version**: `160`
 
-**Описание**: Скорость, с которой игрок будет передвигаться, если зажмет Shift. В Sandbox это равно `400`.
+**Description**: The speed at which players will move if they press Shift. In Sandbox, this is equal to `400`.
 
 
 ## PlayerClimbSpeed
 
-**Формат**: число не меньше `7`
+**Type**: number greater than `7`
 
-**Значение в стандартной версии**: `50`
+**Value in the default version**: `50`
 
-**Описание**: Скорость, с которой игрок будет взбираться/спускаться по лестницам. В Sandbox это равно `200`.
+**Description**: The speed at which players will climb up/down the ladders. In Sandbox, this is equal to `200`.
 
 
 ## Name
 
-**Формат**: `'строка'`
+**Type**: `'string'`
 
-**Значение в стандартной версии**: `'Postsoviet Yard'`
+**Value in the default version**: `'Postsoviet Yard'`
 
-**Описание**: Человеческое название карты. Показывается в логах, если они [включены](#EnableLogs).
+**Description**: The human readable name of the card. It is shown in logs if they are [enabled](#EnableLogs).
 
 
 ## Authors
 
-**Формат**: `{'список строк', 'через запятую', 'в фигурных скобках'}`
+**Type**: `{'string list', 'split by comma', 'in curly brackets'}`
 
-**Значение в стандартной версии**: `{'Yermak', 'MoreTeam'}`
+**Value in the default version**: `{'Yermak', 'MoreTeam'}`
 
-**Описание**: Авторы карты. Отображаются в логах, если они [включены](#EnableLogs).
+**Description**: The authors of the map. Are displayed in logs if they are [enabled](#EnableLogs).
 
 
 ## LocalePrefix
 
-**Формат**: `'строка'`
+**Type**: `'string'`
 
-**Значение в стандартной версии**: `'ps'`
+**Value in the default version**: `'ps'`
 
-**Описание**: Общая строка для всех ключей локализации карты. Не должна заканчиваться точкой! Точку в конце ставит скрипт самостоятельно. См. [Локализация](https://github.com/Wani4ka/GModQuests/wiki/Localization)
+**Description**: A common string for all map localization keys. It should not end with a dot! The script puts the dot at the end on its own. See [Localization](https://github.com/Wani4ka/GModQuests/wiki/Localization-en-US).
 
 
 ## EnableLogs
 
-**Формат**: `true` или `false`
+**Type**: `true` or `false`
 
-**Значение в стандартной версии**: `true`
+**Value in the default version**: `true`
 
-**Описание**: Если установлено значение `true`, то вместо списка игроков будут показываться предыдущие строки текста, отправленные картой.
+**Description**: If set to `true`, then the previous lines of text sent by the map will be displayed instead of the scoreboard.
 
 
 ## ShowHealth
 
-**Формат**: `true` или `false`
+**Type**: `true` or `false`
 
-**Значение в стандартной версии**: `false`
+**Value in the default version**: `false`
 
-**Описание**: Если установлено значение `false`, то индикатор здоровья в левом нижнем углу будет скрыт. Рекомендуется значение `false` для карт, на которых трата здоровья не задумана по сюжету.
+**Description**: If set to 'false`, the health indicator in the lower left corner will be hidden. The value `false` is recommended for maps where damage is not conceived according to the plot.
 
 
 ## TypesData
 
-**Формат**: `{[0] = {Список объектов}, [1] = {Структуры Type}, [2] = {Через запятую}, [3] = {В фигурных скобках}}`
+**Type**: `{[0] = {List ob objects}, [1] = {of Type structure}, [2] = {split by command}, [3] = {in curly brackets}}`
 
-**Значение в стандартной версии**: `{[0] = {...}, [-1] = {...}, [2] = {...}}`
+**Value in the default version**: `{[0] = {...}, [-1] = {...}, [2] = {...}}`
 
-**Описание**: См. [Структура Type](https://github.com/Wani4ka/GModQuests/wiki/Structure)
+**Description**: See [Type structure](https://github.com/Wani4ka/GModQuests/wiki/Structure-en-US)
 
 
 ## surface.CreateFont
 
-**Формат**: несколько выражений вида `surface.CreateFont('fontName', {...})`
+**Type**: a bunch of statements like `surface.CreateFont('fontName', {...})`
 
-**Значение в стандартной версии**: `surface.CreateFont('postsoviet', {...})`
+**Value in the default version**: `surface.CreateFont('postsoviet', {...})`
 
-**Описание**: Каждый тип требует указывать название шрифта, которое передается первым аргументом (например, `postsoviet` в стандартной версии). В фигурных скобках указываются параметры шрифта: название шрифта из файла, размер, жирность, сделать ли его курсивным, подчеркнуть ли и т.д. *Обязательно указывайте строку `extended = true`, если хоть одна строка имеет буквы, отличные от английских*. Размер рекомендуется делать зависящим от ширины экрана. В примере это 1/50 ширины экрана, т.е. `ScrW() / 50`. См. [описание функции](https://wiki.facepunch.com/gmod/surface.CreateFont).
+**Description**: Each type requires specifying the font name, which is passed as the first argument (for example, `postsoviet` in the standard version). The font parameters are specified in curly brackets: the font name from the file, size, fatness, whether to make it italic, whether to emphasize, etc. *Be sure to specify the string `extended = true` if at least one string in any localization has letters other than English*. It is recommended to make the size depend on the width of the screen. In the example, this is 1/50 of the screen width, i.e. `ScrW() / 50`. See [function description](https://wiki.facepunch.com/gmod/surface.CreateFont).
