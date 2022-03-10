@@ -3,9 +3,8 @@
 
 ***
 
-1. **[🏡 Главная](https://github.com/Wani4ka/GModQuests/wiki/Home)**
-2. **[🏗️ Установка](https://github.com/Wani4ka/GModQuests/wiki/Setup)** **(начать здесь)**
-3. **[🔧 Настройка](https://github.com/Wani4ka/GModQuests/wiki/Configuration)**
-4. **[🔮 Структура Type](https://github.com/Wani4ka/GModQuests/wiki/Structure)**
-5. **[💬 Локализация](https://github.com/Wani4ka/GModQuests/wiki/Localization)**
-6. **[❓ FAQ](https://github.com/Wani4ka/GModQuests/wiki/FAQ)**
+1. **[🏗️ Установка](https://github.com/Wani4ka/GModQuests/wiki/Setup)** **(начать здесь)**
+2. **[🔧 Настройка](https://github.com/Wani4ka/GModQuests/wiki/Configuration)**
+3. **[🔮 Структура Type](https://github.com/Wani4ka/GModQuests/wiki/Structure)**
+4. **[💬 Локализация](https://github.com/Wani4ka/GModQuests/wiki/Localization)**
+5. **[❓ FAQ](https://github.com/Wani4ka/GModQuests/wiki/FAQ)**
