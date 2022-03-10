@@ -5,6 +5,6 @@
 
 * **[🏗️ Setup](https://github.com/Wani4ka/GModQuests/wiki/Setup-en-US)** **(start here)**
 * **[🔧 Configuration](https://github.com/Wani4ka/GModQuests/wiki/Configuration-en-US)**
-* * **[🔮 Type structure](https://github.com/Wani4ka/GModQuests/wiki/Structure-en-US)**
+* **[🔮 Type structure](https://github.com/Wani4ka/GModQuests/wiki/Structure-en-US)**
 * **[💬 Localization](https://github.com/Wani4ka/GModQuests/wiki/Localization-en-US)**
 * **[❓ FAQ](https://github.com/Wani4ka/GModQuests/wiki/FAQ-en-US)**
