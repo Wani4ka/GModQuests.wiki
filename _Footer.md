@@ -1,1 +1,1 @@
-My Discord: `Wani4ka#8888` || Join our [GMod Mappers Community (![](https://files.softicons.com/download/internet-cons/flag-icons-by-custom-icon-design/png/16/Russia-Flag.png))](https://discord.gg/Yt8vaU7Kyk)
+My Discord: `Wani4ka#8888` || Join our [GMod Mappers Community (Russian-speaking)](https://discord.gg/Yt8vaU7Kyk)
