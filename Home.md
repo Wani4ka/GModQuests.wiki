@@ -1,10 +1,29 @@
-### [Switch to English](https://github.com/Wani4ka/GModQuests/wiki/Home-en-US)
+# Wani4ka Quests
 
----
+Этот аддон может помочь мапперу создать квест-карту в Garry's Mod, не углубляясь в изучение Lua. На данный момент аддон имеет следующие фичи:
 
-### [🏗️ 1. Установка](https://github.com/Wani4ka/GModQuests/wiki/Setup)
-### [🔧 2. Настройка](https://github.com/Wani4ka/GModQuests/wiki/Configuration)
-### [🔮 3. Описание структуры Type](https://github.com/Wani4ka/GModQuests/wiki/Structure)
-### [💬 4. Локализация](https://github.com/Wani4ka/GModQuests/wiki/Localization)
-### [🔨 5. Работа в Hammer](https://github.com/Wani4ka/GModQuests/wiki/Hammer)
-### [❓ FAQ](https://github.com/Wani4ka/GModQuests/wiki/FAQ)
+- Отключен noclip'а на карте;
+- Отключено контекстное меню и Q-меню от Sandbox'а;
+- Отключены надоедающие подсказки о том, что их можно выключить в контекстном меню (🤦‍♂️);
+- Возможность отключить использование фонарика;
+- Возможность указать для игрока...
+  - Скорость ходьбы;
+  - Скорость медленной ходьбы;
+  - Скорость бега;
+  - Скорость взбирания по лестницам;
+  - Скорость ходьбы в приседе;
+  - Высоту прыжка;
+- Возможность отключить выдачу стандартного оружия при входе на карту;
+- Возможность отключить любой урон;
+- Возможность отключить урон от падения (и соответствующий звук);
+- Возможность отключить отрисовку количества здоровья;
+- **Возможность вывести любое сообщение на экран игроку**;
+- **Возможность заменить список игроков на историю сообщений**;
+- **Локализация сообщений**.
+
+## Как с этим работать
+1. Сначала нужно [скачать скрипты, добавить в свой аддон и в Hammer](https://github.com/Wani4ka/GModQuests/wiki/Setup)
+2. Затем нужно [настроить файл конфигурации](https://github.com/Wani4ka/GModQuests/wiki/Configuration)
+3. Для предопределения типов стоит [ознакомиться с их структурой](https://github.com/Wani4ka/GModQuests/wiki/Structure)
+4. Далее нужно [прикинуть файлы локализации](https://github.com/Wani4ka/GModQuests/wiki/Localization)
+5. После этого можно приступать к [работе в Hammer](https://github.com/Wani4ka/GModQuests/wiki/Hammer)
