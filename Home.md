@@ -22,6 +22,8 @@
 - **Локализация сообщений**.
 
 ## Как с этим работать
+**TL;DR** Изучите каждую ссылку из сайдбара по порядку сверху вниз.
+
 1. Сначала нужно [скачать скрипты, добавить в свой аддон и в Hammer](https://github.com/Wani4ka/GModQuests/wiki/Setup)
 2. Затем нужно [настроить файл конфигурации](https://github.com/Wani4ka/GModQuests/wiki/Configuration)
 3. Для предопределения типов стоит [ознакомиться с их структурой](https://github.com/Wani4ka/GModQuests/wiki/Structure)
