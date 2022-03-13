@@ -1,1 +1,1 @@
-My Discord: `Wani4ka#8888` || Join our [GMod Mappers Community (Russian-speaking)](https://discord.gg/Yt8vaU7Kyk)
+[Связаться с автором](https://linktr.ee/wani4ka) | [Коммьюнити мапперов](https://discord.gg/Yt8vaU7Kyk)
