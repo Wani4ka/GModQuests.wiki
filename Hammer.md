@@ -3,9 +3,9 @@
 
 Скрипты предусматривают несколько энтити, которые мапперы могут использовать в Hammer'е для работы.
 
-- [quest_text_toggleable](#quest-text-toggleable)
-- [quest_text_timed](#quest-text-timed)
-- [quest_config](#quest-config)
+- [quest_text_toggleable](#quest_text_toggleable)
+- [quest_text_timed](#quest_text_timed)
+- [quest_config](#quest_config)
 
 # quest_text_toggleable
 Этот текст при вызове [ShowToActivator](#showtoactivator) или [ShowToEveryone](#showtoeveryone) будет находиться на экране до тех пор, пока не будет скрыт отдельным вызовом [HideFromActivator](#hidefromactivator) или [HideFromEveryone](#hidefromeveryone).
