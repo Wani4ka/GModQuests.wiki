@@ -2,6 +2,11 @@
 > It is assumed that the reader of this page has already read all the previous pages in the sidebar. If not, it's better to do it, otherwise questions will arise.
 
 The scripts provide several entities that mappers can use in Hammer to work.
+
+- [quest_text_toggleable](#quest_text_toggleable)
+- [quest_text_timed](#quest_text_timed)
+- [quest_config](#quest_config)
+
 # quest_text_toggleable
 When calling [ShowToActivator](#showtoactivator) or [ShowToEveryone](#showtoeveryone), this text will remain on the screen until it is hidden by a separate call to [HideFromActivator](#hidefromactivator) or [HideFromEveryone](#hidefromeveryone).
 
@@ -9,8 +14,29 @@ When calling [ShowToActivator](#showtoactivator) or [ShowToEveryone](#showtoever
 
 In the example above, when the button is clicked, [ShowToEveryone](#showtoeveryone) is called for a certain `quest_text_toggleable`. However, the button does not press itself, for this you need to interact with it again. At the same time, when the button is pressed, [HideFromEveryone](#hidefromeveryone) is called at the same `quest_text_toggleable`.
 
-## Properties
+* [Properties](#properties)
+* [Spawnflags](#spawnflags)
+* [Inputs](#inputs)
 
+## Properties
+- [Localization Keys](#localization-keys)
+- [Fade in](#fade-in)
+- [Multiline Fade-In Style](#multiline-fade-in-style)
+- [Fade-In Delay](#fade-in-delay)
+- [Fade out](#fade-out)
+- [Multiline Fade-Out Style](#multiline-fade-out-style)
+- [Fade-Out Delay](#fade-out-delay)
+- [Type Name](#type-name)
+- [Margin Left](#margin-left)
+- [Margin Top](#margin-top)
+- [Margin Right](#margin-right)
+- [Margin Bottom](#margin-bottom)
+- [Font Name](#font-name)
+- [Font Size](#font-size)
+- [Font Weight](#font-weight)
+- [Horizontal Alignment of Lines](#horizontal-alignment-of-lines)
+- [Text Color](#text-color)
+  
 ### Localization Keys
 **(Required)** Separated by commas, list the localization keys that you want to display on the screen. Each individual key will be output in a separate line. To insert an empty string, insert the token `[$nl]` instead of the key name.
 
@@ -128,6 +154,11 @@ The color of the lines in the format `R G B` format. Hammer's SmartEdit has a co
 - [ ] **Add a strike through**
 
 ## Inputs
++ [ShowToActivator](#showtoactivator)
++ [ShowToEveryone](#showtoeveryone)
++ [HideFromActivator](#hidefromactivator)
++ [HideFromEveryone](#hidefromeveryone)
+
 ### ShowToActivator
 Shows the text with the corresponding animation to the activator, that is, the one who started the current I/O chain. For example, Player A activates a trigger that presses a button, which presses another button, ..., which calls this Input. No matter how many elements in the chain are involved, the activator will be considered player A.
 
@@ -143,7 +174,11 @@ Hides the text with the corresponding animation from all players at the same tim
 # quest_text_timed
 Has the same Properties, Spawnflags, and Inputs as [quest_text_toggleable](#quest_text_toggleable). It also has additional properties:
 
+* [Properties](#properties-1)
+
 ## Properties
++ [Length](#length)
++ [Show in Logs](#show-in-logs)
 
 ### Length
 This floating-point number indicates the number of seconds during which the lines of text will be fully visible. The countdown of this time begins for each row after it has been fully displayed (that is, the opacity becomes equal to *231*). After this time, the line itself will begin to disappear.
@@ -161,6 +196,10 @@ If set to *Yes*, then when this text appears on the screen, it will also be outp
 # quest_config
 This is quite a powerful tool that allows you to change or disable some of the default functions of Garry's Mod, both on a permanent basis and for a while under some conditions.
 
+* [Additivity](#additivity)
+* [Properties](#properties-2)
+* [Inputs](#inputs-1)
+
 ## Additivity
 This is a kind of preface, the purpose of which is to explain why, along with the usual "Enable/Disable" in logical values, there is also a third option, "Do not change".
 
@@ -171,6 +210,17 @@ Thus, when the application of the specified config is called, the values that do
 Among the properties there are also those that take numeric values. In them, "Do not change" means the value *-1*. That is, if you don't want to change the numeric value, then just leave *-1* in the corresponding property.
 
 ## Properties
++ [Apply on Map Load](#apply-on-map-load)
++ [Flashlight](#flashlight)
++ [Damage](#damage)
++ [Fall Damage](#fall-damage)
++ [Player Walk Speed](#player-walk-speed)
++ [Player Slow Walk Speed](#player-slow-walk-speed)
++ [Player Run Speed](#player-run-speed)
++ [Player Ladder Climb Speed](#player-ladder-climb-speed)
++ [Player Crouch Speed](#player-crouch-speed)
++ [Player Jump Power](#player-jump-power)
++ [Health Status](#health-status)
 
 ### Apply on Map Load
 If set to *Yes*, then this config will be automatically applied to all players when loading the map. There is no need to make any additional Input calls for this (although it is not prohibited).
@@ -206,3 +256,13 @@ Must be an integer. Denotes the strength of the player's jump. In Sandbox, the p
 
 ### Health Status
 If set to *No*, the player will not see his health in the lower left corner.
+
+## Inputs
++ [ApplyOnActivator](#applyonactivator)
++ [ApplyOnEveryone](#applyoneveryone)
+
+### ApplyOnActivator
+Applies changes made by this config on activator, that is, the one who started the current I/O chain. For example, Player A activates a trigger that presses a button, which presses another button, ..., which calls this Input. No matter how many elements in the chain are involved, the activator will be considered player A.
+
+### ApplyOnEveryone
+Applies changes made by this config on all players, including those who will join the game later.
