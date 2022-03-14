@@ -7,4 +7,5 @@
 * **[🔧 Configuration](https://github.com/Wani4ka/GModQuests/wiki/Configuration-en-US)**
 * **[🔮 Type structure](https://github.com/Wani4ka/GModQuests/wiki/Structure-en-US)**
 * **[💬 Localization](https://github.com/Wani4ka/GModQuests/wiki/Localization-en-US)**
+* **[🔨 Working in Hammer](https://github.com/Wani4ka/GModQuests/wiki/Hammer-en-US)**
 * **[❓ FAQ](https://github.com/Wani4ka/GModQuests/wiki/FAQ-en-US)**

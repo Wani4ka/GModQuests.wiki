@@ -4,15 +4,16 @@
 
 > Если вы застряли с настройкой конфига или что-то сломалось, откройте [Issue](https://github.com/Wani4ka/GModQuests/issues), и вам помогут.
 
-* [MapID](#mapid)
-* [ShutUp](#shutup)
-* [StripWeapons](#stripweapons)
-* [Name](#name)
-* [Authors](#authors)
-* [LocalePrefix](#localeprefix)
-* [EnableLogs](#enablelogs)
-* [TypesData](#typesdata)
-* [surface.CreateFont](#surfacecreatefont)
+- [Настройка](#настройка)
+	- [MapID](#mapid)
+	- [ShutUp](#shutup)
+	- [StripWeapons](#stripweapons)
+	- [Name](#name)
+	- [Authors](#authors)
+	- [LocalePrefix](#localeprefix)
+	- [EnableLogs](#enablelogs)
+	- [TypesData](#typesdata)
+	- [surface.CreateFont](#surfacecreatefont)
 
 ## MapID
 
@@ -90,6 +91,6 @@
 
 **Формат**: несколько выражений вида `surface.CreateFont('fontName', {...})`
 
-**Значение в стандартной версии**: `surface.CreateFont('postsoviet', {...})`
+**Значение в стандартной версии**: `surface.CreateFont('wani4kaFont', {...})`
 
 **Описание**: Каждый тип требует указывать название шрифта, которое передается первым аргументом (например, `wani4kaFont` в стандартной версии). В фигурных скобках указываются параметры шрифта: название шрифта из файла, размер, жирность, сделать ли его курсивным, подчеркнуть ли и т.д. *Обязательно указывайте строку `extended = true`, если хоть одна строка имеет буквы, отличные от английских*. Размер рекомендуется делать зависящим от высоты экрана. В примере это 1/28 высоты экрана, т.е. `ScrH() / 28`. См. [описание функции](https://wiki.facepunch.com/gmod/surface.CreateFont).

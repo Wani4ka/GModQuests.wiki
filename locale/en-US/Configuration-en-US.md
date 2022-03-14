@@ -4,57 +4,33 @@ This page describes in detail each editable parameter in the `lua/autorun/config
 
 > In case you are stuck with config settings or something is broken, open an [Issue](https://github.com/Wani4ka/GModQuests/issues), and you will get help.
 
-* [MapID](#mapid)
-* [EnableFlashlight](#enableflashlight)
-* [EnableDamage](#enabledamage)
-* [EnableFallDamage](#enablefalldamage)
-* [StripWeapons](#stripweapons)
-* [PlayerWalkSpeed](#playerwalkspeed)
-* [PlayerSlowWalkSpeed](#playerslowwalkspeed)
-* [PlayerRunSpeed](#playerrunspeed)
-* [PlayerClimbSpeed](#playerclimbspeed)
-* [Name](#name)
-* [Authors](#authors)
-* [LocalePrefix](#localeprefix)
-* [EnableLogs](#enablelogs)
-* [ShowHealth](#showhealth)
-* [TypesData](#typesdata)
-* [surface.CreateFont](#surfacecreatefont)
+- [Configuration](#configuration)
+	- [MapID](#mapid)
+	- [ShutUp](#shutup)
+	- [StripWeapons](#stripweapons)
+	- [Name](#name)
+	- [Authors](#authors)
+	- [LocalePrefix](#localeprefix)
+	- [EnableLogs](#enablelogs)
+	- [TypesData](#typesdata)
+	- [surface.CreateFont](#surfacecreatefont)
 
 ## MapID
 
 **Type**: `'string'`
 
-**Value in the default version**: `'quest_postsoviet_yard'`
+**Value in the default version**: `'wanichka_quest'`
 
 **Description**: The name of the map that the script comes with. If for some reason the game loads a map with a different name, the script will not work.
 
 
-## EnableFlashlight
+## ShutUp
 
 **Type**: `true` or `false`
 
 **Value in the default version**: `false`
 
-**Description**: If set to 'false`, players won't be able to turn on the flashlight.
-
-
-## EnableDamage
-
-**Type**: `true` or `false`
-
-**Value in the default version**: `false`
-
-**Description**: If set to 'false`, players won't receive any damage. The value `false` is recommended for maps where damage is not conceived according to the plot.
-
-
-## EnableFallDamage
-
-**Type**: `true` or `false`
-
-**Value in the default version**: `false`
-
-**Описание**: If set to 'false`, players won't receive damage from falling from a great height. Also disables the sound of breaking a leg when falling.
+**Description**: If set to `false`, the scripts will display an error message in case of incorrect configuration of any `quest_text` when it is activated. If the value is `true`, error messages will not be displayed, but an incorrectly configured `quest_text` will also not respond to inputs in any way. It is recommended to set it to `false` during development and testing, and replace it with `true` when released.
 
 
 ## StripWeapons
@@ -66,47 +42,11 @@ This page describes in detail each editable parameter in the `lua/autorun/config
 **Description**: If set to `true`, players won't receive the standard weapon issued by the game mode (for Sandbox, this is a physgun, gravity gun, toolgun, pistol, etc.)
 
 
-## PlayerWalkSpeed
-
-**Type**: number greater than `7`
-
-**Value in the default version**: `100`
-
-**Description**: The speed at which players will move if they don't hold down Alt, Shift or Ctrl. In Sandbox, this is equal to `200`.
-
-
-## PlayerSlowWalkSpeed
-
-**Type**: number greater than `7`
-
-**Value in the default version**: `50`
-
-**Description**: The speed at which players will move if they press Alt. In Sandbox, this is equal to `100`.
-
-
-## PlayerRunSpeed
-
-**Type**: number greater than `7`
-
-**Value in the default version**: `160`
-
-**Description**: The speed at which players will move if they press Shift. In Sandbox, this is equal to `400`.
-
-
-## PlayerClimbSpeed
-
-**Type**: number greater than `7`
-
-**Value in the default version**: `50`
-
-**Description**: The speed at which players will climb up/down the ladders. In Sandbox, this is equal to `200`.
-
-
 ## Name
 
 **Type**: `'string'`
 
-**Value in the default version**: `'Postsoviet Yard'`
+**Value in the default version**: `'Sample Wani4ka Quest'`
 
 **Description**: The human readable name of the card. It is shown in logs if they are [enabled](#EnableLogs).
 
@@ -115,7 +55,7 @@ This page describes in detail each editable parameter in the `lua/autorun/config
 
 **Type**: `{'string list', 'split by comma', 'in curly brackets'}`
 
-**Value in the default version**: `{'Yermak', 'MoreTeam'}`
+**Value in the default version**: `{'Yermak'}`
 
 **Description**: The authors of the map. Are displayed in logs if they are [enabled](#EnableLogs).
 
@@ -138,20 +78,11 @@ This page describes in detail each editable parameter in the `lua/autorun/config
 **Description**: If set to `true`, then the previous lines of text sent by the map will be displayed instead of the scoreboard.
 
 
-## ShowHealth
-
-**Type**: `true` or `false`
-
-**Value in the default version**: `false`
-
-**Description**: If set to 'false`, the health indicator in the lower left corner will be hidden. The value `false` is recommended for maps where damage is not conceived according to the plot.
-
-
 ## TypesData
 
-**Type**: `{[0] = {List ob objects}, [1] = {of Type structure}, [2] = {split by command}, [3] = {in curly brackets}}`
+**Type**: `{['printedText'] = {List of objects}, ['mainCharacterThoughts'] = {of Type structure}, ['messageFromAuthors'] = {split by command}, ['easterEgg'] = {in curly brackets}}`
 
-**Value in the default version**: `{[0] = {...}, [-1] = {...}, [2] = {...}}`
+**Value in the default version**: `{['printedText'] = {...}, ['mainCharacterThoughts'] = {...}, ['messageFromAuthors'] = {...}}`
 
 **Description**: See [Type structure](https://github.com/Wani4ka/GModQuests/wiki/Structure-en-US)
 
@@ -160,6 +91,6 @@ This page describes in detail each editable parameter in the `lua/autorun/config
 
 **Type**: a bunch of statements like `surface.CreateFont('fontName', {...})`
 
-**Value in the default version**: `surface.CreateFont('postsoviet', {...})`
+**Value in the default version**: `surface.CreateFont('wani4kaFont', {...})`
 
-**Description**: Each type requires specifying the font name, which is passed as the first argument (for example, `postsoviet` in the standard version). The font parameters are specified in curly brackets: the font name from the file, size, fatness, whether to make it italic, whether to emphasize, etc. *Be sure to specify the string `extended = true` if at least one string in any localization has letters other than English*. It is recommended to make the size depend on the width of the screen. In the example, this is 1/50 of the screen width, i.e. `ScrW() / 50`. See [function description](https://wiki.facepunch.com/gmod/surface.CreateFont).
+**Description**: Each type requires specifying the font name, which is passed as the first argument (for example, `wani4kaFont` in the default version). The font parameters are specified in curly brackets: the font name from the file, size, fatness, whether to make it italic, whether to emphasize, etc. *Be sure to specify the string `extended = true` if at least one string in any localization has letters other than English*. It is recommended to make the size depend on the height of the screen. In the example, this is 1/28 of the screen height, i.e. `ScrH() / 28`. See [function description](https://wiki.facepunch.com/gmod/surface.CreateFont).

@@ -1,0 +1,1 @@
+[Contact author](https://linktr.ee/wani4ka) | [Mappers' community (Russian-speaking)](https://discord.gg/Yt8vaU7Kyk)

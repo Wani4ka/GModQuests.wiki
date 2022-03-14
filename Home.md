@@ -1,5 +1,7 @@
 # Wani4ka Quests
 
+> [Switch to English](https://github.com/Wani4ka/GModQuests/wiki/Home-en-US)
+
 Этот аддон может помочь мапперу создать квест-карту в Garry's Mod, не углубляясь в изучение Lua. На данный момент аддон имеет следующие фичи:
 
 - Отключен noclip'а на карте;
