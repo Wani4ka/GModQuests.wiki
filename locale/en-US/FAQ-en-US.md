@@ -1,23 +1,23 @@
-# Часто задаваемые вопросы
-Некоторые вопросы на самом деле задаются не так часто, но на всякий случай уже прописаны здесь.
+# Frequently Asked Questions
+Some questions are actually not asked so often, but just in case they are already defined here.
 
-## ❓ Почему исходный код сжат?
+## ❓ Why is the source code compressed?
 
-💬 Очевидно, чтобы уменьшить его размер. Вы с легкостью можете вместо архива из релиза скачать репозиторий через соответствующую кнопку на GitHub'е и поместить _src/lua в свой аддон. Правда, сжатый код весит примерно на 20% меньше, чем исходный.
+💬 Obviously to reduce its size. You can easily download the repository instead of the archive from the release via the corresponding button on GitHub and put _src/lua in your addon. However, the compressed code weighs about 20% less than the original one.
 
-Также, сжатый код гораздо тяжелее редактировать, что будет намекать на то, что если маппер захочет внести изменения в код, то ему следовало бы
-1. иметь знания в lua (иначе очень легко можно что-то сломать и обвинить в этом разработчика)
-2. вносить эти изменения для всех
+Also, compressed code is much harder to edit, which will hint that if the mapper wants to make changes to the code, then they should
+1. have knowledge in lua (otherwise it is very easy to break something and blame the developer for it)
+2. contribute for everyone
 
-Если у вас есть идея новой фичи, или вы нашли баг, опишите его в [Issues](https://github.com/Wani4ka/GModQuests/issues). Если вы готовы реализовать эту фичу или пофиксить баг самостоятельно, создайте форк репозитория, коммитните изменения, после чего создайте [пулл-реквест](https://github.com/Wani4ka/GModQuests/pulls) в оригинальном репозитории.
+If you have an idea for a new feature, or you have found a bug, describe it in [Issues](https://github.com/Wani4ka/GModQuests/issues). If you are ready to implement this feature or fix the bug yourself, create a fork of the repository, commit the changes, and then create a [pull request](https://github.com/Wani4ka/GModQuests/pulls) in the original repository.
 
-## ❓ Можно ли сжать конфиг?
+## ❓ Is it possible to compress the config?
 
-💬 Проще всего сделать это вручную:
-1. Сотрите все записи вида `-- some text here` (в VSCode они подсвечены зеленым)
-2. Уберите все пустые строки
+💬 The easiest way is to do it manually:
+1. Erase all entries like `--some text here` (in VSCode they are highlighted in green)
+2. Remove all empty lines
 
-Этого вполне будет достаточно, чтобы в случае чего можно было изменить конфиг, но при этом размер файла уже уменьшится. В крайнем случае можно использовать [онлайн-инструменты](https://mothereff.in/lua-minifier), но редактировать конфиг тогда будет тяжелее.
+This will be quite enough to edit the config when required, and the file size will already decrease. If you are a tryharder, you can use [online tools](https://mother.in/lua-minifier), but editing the config will then be harder.
 
-## ❓ Как расставляются пустые строки в истории сообщений?
-💬 Пустая строка появляется в тот момент, когда последнее сообщение любого типа, которое игрок получил на экран, исчезло более трех секунд назад. Это сделано для того, чтобы повествование не сливалось в одну стену текста, и можно было понять, где начинается последний услышанный диалог или действие.
+## ❓ How are empty lines placed in the message history?
+💬 An empty line appears when the last message of any type that the player received on the screen disappeared more than three seconds ago. This is done so that the narrative does not merge into one wall of text, and it is possible to understand where the last heard dialogue or action begins.

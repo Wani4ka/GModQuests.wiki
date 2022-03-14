@@ -50,7 +50,7 @@ ps.text_1_4
 Если [Multiline Fade-Out Style](#multiline-fade-out-style) выбран как "Hide next line after current line is fully hidden", можно задать промежуток времени, спустя которое новая строка начнет исчезать на экране после полного исчезания предыдущей.
 
 ### Type Name
-Название предопределенного в [config.lua](https://github.com/Wani4ka/GModQuests/wiki/Configuration#typesdata) типа текста. Заменяет собой все дальнейшие поля в этом интерфейсе (не на странице!)
+Название предопределенного в [config.lua](https://github.com/Wani4ka/GModQuests/wiki/Configuration#typesdata) типа текста. Заменяет собой все дальнейшие поля этого энтити.
 
 ---
 

@@ -1,122 +1,122 @@
-# Локализация
+# Localization
 
-Возможность переводить вашу карту на разные языки указывает, что в Source вам нужно передавать в функцию не непосредственно строку текста, а только ее ключ. Клиентская часть игры самостоятельно, на основе выбранного языка, определит по ключу, какую строку нужно вывести на экран. Ваша задача - написать эти строки для каждого передаваемого ключа в своем родном языке, после чего привлечь переводчиков или свои языковые знания, чтобы перевести эти строки на как можно большее количество языков. Про перевод и пойдет речь на этой странице.
+The ability to translate your map into different languages indicates that in Hammer you need to pass to the function not directly a line of text, but only its key. The client part of the game independently, based on the selected language, will determine by the key which line needs to be displayed on the screen. Your task is to write these lines for each transmitted key in your native language, and then involve translators or your language knowledge to translate these lines into as many languages as possible. The translation will be discussed on this page.
 
-> **TL;DR** В аддоне используется стандартная схема локализации в Garry's Mod через *.properties*-файлы.
+> **TL;DR** The scripts utilize the default localization scheme in Garry's Mod via *.properties* files.
 
 ---
 
-## Структура файла локализации
-Этот аддон в качестве файлов локализации принимает файлы в формате *.properties*, по одному языку в файле. Ниже приведен пример такого формата:
+## Localization file structure
+These scripts accept files in the *.properties* format as localization files, one language per file. Below is an example of this format:
 ```properties
 ps.text_2_3=You should check the yellow garage for it.
 ps.text_2_4=And if you find it burn it to ashes.
 ps.text_2_5=Please hurry, or...
 ```
 
-`ps` -- это префикс всех ключей, определяется на этапе [конфигурации](https://github.com/Wani4ka/GModQuests/wiki/Configuration#LocalePrefix). Это какая-то строка, с которой точно будут начинаться все ваши ключи в локализации.
+`ps` -- this is the prefix of all keys, determined at the [configuration](https://github.com/Wani4ka/GModQuests/wiki/Configuration-en-US#LocalePrefix) stage. This is some kind of string that all your localization keys will definitely start with.
 
-`text_2_3`, `text_2_4`, `text_2_5` -- это те аргументы, которые вы бы хотели передать из Hammer'а.
+`text_2_3`, `text_2_4`, `text_2_5` -- these are the arguments that you would like to pass from Hammer.
 
-Например, если в конфиге префикс локализации установлен `ps`, и вы передаете из Hammer'а `my_text`, в итоге игра будет искать в *.properties*-файлах локализации строку вида `ps`+`.`+`my_text` = `ps.my_text`.
+For example, if the localization prefix is set to `ps` in the config, and you pass `my_text` from Hammer, as a result, the game will search in *.properties* localization files for a string like `ps`+`.`+`my_text` = `ps.my_text`.
 
-### Нюанс
+### Nuance
 
-В процессе перевода могут возникнуть трудности, связанные с правилами написания *.properties*-файлов. Большинство языков имеет буквы, отличные от латинских, но в файл **нельзя** записать просто, к примеру,
+During the translation process, difficulties may arise related to the rules for writing *.properties* files. Most languages have letters other than Latin, but you can't just **write** to a file, for example,
 ```properties
 ps.text_2_3=Посмотри в жёлтом гараже.
 ps.text_2_4=И если найдёшь — сожги.
 ps.text_2_5=Пожалуйста, поторопись, иначе...
 ```
-Каждую букву, отличную от английской, а также знак равенства, двоеточие, решётку и восклицательный знак нужно "экранировать". Если делать это вручную, может уйти немало времени. В результате получится нечитабельный файл, в котором будет очень тяжело ориентироваться. Проще воспользоваться программами, позволяющими легко редактировать *.properties*-файлы.
+Every letter other than English, as well as the equal sign, colon, lattice and exclamation mark need to be "escaped". If you do it manually, it can take a lot of time. The result will be an unreadable file, which will be very difficult to navigate. It is easier to use programs that allow you to easily edit *.properties* files.
 
-Пример такой программы - [JLokalize](https://sourceforge.net/projects/jlokalize/). Она позволяет создавать переводы для разных языков, показывает, какие ключи еще не были переведены, а самое главное -- берет всю грязную работу в виде экранирования на себя. Для работы программы понадобится Java.
+An example of such a program is [JLokalize](https://sourceforge.net/projects/jlokalize/). It allows you to create translations for different languages, shows which keys have not yet been translated, and most importantly - takes all the dirty work in the form of escaping on yourself. The program will need Java to work.
 
-![](https://i.imgur.com/CdoRz7A.png)
+![](https://i.imgur.com/WczvC53.png)
 
-> **TL;DR** Эта страница по большей части будет посвящена работе в этой программе. В конце описано, куда нужно поместить получившиеся *.properties*-файлы, чтобы все заработало.
+> **TL;DR** This page will mostly be devoted to working in this program. At the end, it describes where to put the resulting *.properties* files to make everything work.
 
-## Создание исходного материала
-После запуска программы нужно создать новый файл, в котором вы определите ключи и соответствующие им значения в вашем родном языке. За основной лучше брать язык, который вы знаете лучше всего, тогда вы сможете наиболее точно для себя написать текст, после чего отдать его людям, которые знают этот язык и еще какой-то.
-<details><summary>Фото</summary>
+## Creating the source material
+After launching the program, you need to create a new file in which you define the keys and their corresponding values in your native language. It is better to take the language that you know best as the main one, then you will be able to write the text most accurately for yourself, and then give it to people who know this language and some other.
+<details><summary>Photo</summary>
 
 ![](https://i.imgur.com/nsGQiJp.png)
 
 </details>
 
-Назвать проект можно как угодно (желательно используя только английские буквы и цифры), соответствующий файл будет называться в виде `projectname.properties`. После создания в левом верхнем углу (в списке языков) появится название проекта с припиской *"(Master)"*, означающей, что на этот файл JLokalize будет ориентироваться, проверяя непереведенные ключи в других языках.
+You can name the project as you like (preferably using only English letters and numbers), the corresponding file will be named in the form of `projectname.properties`. After creation, the project name will appear in the upper left corner (in the list of languages) with the note *"(Master)"*, meaning that JLokalize will focus on this file by checking untranslated keys in other languages.
 
-Создайте первый ключ, нажав на соответствующую кнопку в верхней панели. В предложенном окне введите его название в формате `prefix.key` (см. ["Структура локализации"](#Структура-локализации))
-<details><summary>Фото</summary>
+Create the first key by clicking on the corresponding button in the upper panel. In the suggested window, enter its name in the format 'prefix.key` (see ["Localization file structure"](#localization-file-structure))
+<details><summary>Photo</summary>
 
 ![](https://i.imgur.com/h9lgWSo.png)
 
 </details>
 
-В панели "Keys" появился новый ключ. Напротив его названия красный маркер, означающий, что этот ключ еще не сохранен в итоговый файл. В поле "Translation" можно написать оригинальную строку текста под этим ключом, после чего сохранить проект (Ctrl+S). Выберите папку, в которой хотите сохранить проект. Лучше создать для этого отдельную директорию, потому что на каждый язык JLokalize создает отдельный *.properties*-файл (что нам и нужно).
-<details><summary>Фото</summary>
+A new key has appeared in the Keys panel. There is a red marker next to its name, meaning that this key has not yet been saved to the final file. In the "Translation" field, you can write the original line of text under this key, and then save the project (Ctrl+S). Select the folder where you want to save the project. It is better to create a separate directory for this, because JLokalize creates a separate *.properties* file for each language (which is what we need).
+<details><summary>Photo</summary>
 
 ![](https://i.imgur.com/kRhiJMI.png)
 
 </details>
 
-Теперь нужно записать все остальные строки, используемые вашей картой, создавая для каждой строки ключ в JLokalize.
-<details><summary>Фото</summary>
+Now you need to write down all the other lines used by your map, creating a key for each line in JLokalize.
+<details><summary>Photo</summary>
 
 ![](https://i.imgur.com/OKnMG3i.png)
 
 </details>
 
-## Перевод на другие языки
+## Translation into other language
 
-В верхней панели JLokalize нажмите "Add new language". Откроется диалог с выбором языка. Найдите нужный язык в таблице ниже (Garry's Mod поддерживает только эти языки) и укажите соответствующие коды языка и страны (если имеется):
+In the top panel of JLokalize, click "Add new language". A dialog opens with the language selection. Find the desired language in the table below (Garry's Mod supports only these languages) and specify the appropriate language and country codes (if available):
 
-Language | Country | Язык | \| | Language | Country | Язык
----------|---------|------|----|----------|---------|-----
-| `bg` | | Болгарский | \| | `cs` | | Чешский
-| `da` | | Датский | \| | `de` | | Немецкий
-| `el` | | Греческий | \| | `es` | `ES` | Испанский
-| `en` | | Английский | \| | `en` | `PT` | Пиратский Английский
-| `et` | | Эстонский | \| | `fi` | | Финский
-| `he` | | Иврит | \| | `hr` | | Хорватский
-| `hu` | | Венгерский | \| | `fr` | | Французский
-| `it` | | Итальянский | \| | `ja` | | Японский
-| `lt` | | Латвийский | \| | `nl` | | Голландский
-| `no` | | Норвежский | \| | `ko` | | Корейский
-| `pl` | | Польский | \| | `pt` | `BR` | Португальский (Бразилия)
-| `ru` | | Русский | \| | `sk` | | Словацкий
-| `sv` | `SE` | Шведский | \| | `pt` | `PT` | Португальский (Португалия)
-| `th` | | Тайский | \| | `tr` | | Турецкий
-| `uk` | | Украинский | \| | `zh` | `TW` | Китайский Традиционный
-| `vi` | | Вьетнамский | \| | `zh` | `CN` | Китайский Упрощенный
+Language | Country | Language name | \| | Language | Country | Language name
+---------|---------|---------------|----|----------|---------|--------------
+| `bg` | | Bulgarian | \| | `cs` | | Czech
+| `da` | | Danish | \| | `de` | | German
+| `el` | | Greek | \| | `es` | `ES` | Spanish
+| `en` | | English | \| | `en` | `PT` | Pirate English
+| `et` | | Estonian | \| | `fi` | | Finnish
+| `he` | | Hebrew | \| | `hr` | | Croatian
+| `hu` | | Hungarian | \| | `fr` | | French
+| `it` | | Italian | \| | `ja` | | Japanese
+| `lt` | | Lithuanian | \| | `nl` | | Dutch
+| `no` | | Norwegian | \| | `ko` | | Korean
+| `pl` | | Polish | \| | `pt` | `BR` | Portugese (Brazil)
+| `ru` | | Russian | \| | `sk` | | Slovak
+| `sv` | `SE` | Swedish | \| | `pt` | `PT` | Portugese (Portugal)
+| `th` | | Thai | \| | `tr` | | Turkish
+| `uk` | | Ukrainian | \| | `zh` | `TW` | Chinese Traditional
+| `vi` | | Vietnamese | \| | `zh` | `CN` | Chinese Simplified
 
-<details><summary>Фото</summary>
+<details><summary>Photo</summary>
 
 ![](https://i.imgur.com/4Z8bcCD.png)
 
 </details>
 
-После этого в списке языков появится созданный язык, и при его выборе слева внизу прогресс перевода будет показывать "0%", что означает, что ни одна строка, заданная в исходном материале, еще не переведена на этот язык.
-<details><summary>Фото</summary>
+After that, the created language will appear in the list of languages, and when it is selected at the bottom left, the translation progress will show "0%", which means that not a single line specified in the source material has yet been translated into this language.
+<details><summary>Photo</summary>
 
 ![](https://i.imgur.com/QXRL7Vx.png)
 
 </details>
 
-Можно выбрать ключ в панели "Keys" и перевести его строку, ориентируясь на строку этого ключа в исходном материале, которая отображается сверху. При нажатии на кнопку "Use" исходный материал скопируется в текстовое окно перевода. По мере заполнения после каждого сохранения проекта прогресс перевода будет обновляться.
-<details><summary>Фото</summary>
+You can select a key in the "Keys" panel and translate its string, focusing on the string of this key in the source material, which is displayed at the top. When you click on the "Use" button, the source material is copied into the translation text window. As the project is filled out after each save, the translation progress will be updated.
+<details><summary>Photo</summary>
 
 ![](https://i.imgur.com/dkRMTBb.png)
 
 </details>
 
-## Перенос языковых файлов в аддон
-После завершения редактирования в папке, где был сохранён проект, можно обнаружить несколько файлов:
+## Transferring language files to the addon
+After editing is completed, several files can be found in the folder where the project was saved.:
 
 ![](https://i.imgur.com/kWreXFU.png)
 
-В каждом файле хранится перевод ваших строк для отдельного языка, а в основном файле (в названии которого нет `_`) -- исходный материал. Эти файлы нужно "разнести" по соответствующим папкам в формате, нужном Garry's Mod. В папке своего аддона создайте папки `resource/localization`. В `localization` создайте по папке на каждый из переведенных языков, назовите их в формате `lang-COUNTRY`, где `lang` -- двухбуквенный код языка из таблицы выше, а `COUNTRY` -- двухбуквенный код страны из таблицы выше (если такой код в таблице есть). Код языка нужно писать обычными буквами, а код страны -- заглавными. В качестве ориентира могут выступать названия файлов локализации, которые имеют формат `projectname_lang_COUNTRY.properties`. Обратите внимание, что `lang` и `COUNTRY` в названии этих файлов разделены подчеркиванием, а в названии папок их нужно разделять дефисом.
+Each file stores the translation of your lines for a separate language, and the main file (which does not have a `_` in its name) contains the source material. These files need to be "spread" into the appropriate folders in the format required by Garry's Mod. In the folder of your addon, create the folders `resource/localization`. In `localization`, create a folder for each of the translated languages, name them in the format `lang-COUNTRY`, where `lang` is the two-letter language code from the table above, and `COUNTRY` is the two-letter country code from the table above (if there is such a code in the table). The language code should be written in lowercase letters, and the country code in uppercase letters. The names of localization files that have the format `projectname_lang_COUNTRY.properties` can serve you as a guide. Note that `lang` and `COUNTRY` in the names of these files are separated by an underscore, and in the names of folders they need to be separated by a dash.
 
-Итоговая структура должна получиться такая:
+The final structure should be as follows:
 
 ![](https://i.imgur.com/dyz8V47.png)
