@@ -5,15 +5,16 @@
 > Если вы застряли с настройкой конфига или что-то сломалось, откройте [Issue](https://github.com/Wani4ka/GModQuests/issues), и вам помогут.
 
 - [Настройка](#настройка)
-	- [MapID](#mapid)
-	- [ShutUp](#shutup)
-	- [StripWeapons](#stripweapons)
-	- [Name](#name)
-	- [Authors](#authors)
-	- [LocalePrefix](#localeprefix)
-	- [EnableLogs](#enablelogs)
-	- [TypesData](#typesdata)
-	- [surface.CreateFont](#surfacecreatefont)
+- [MapID](#mapid)
+- [ShutUp](#shutup)
+- [EnableNoclip](#enablenoclip)
+- [StripWeapons](#stripweapons)
+- [Name](#name)
+- [Authors](#authors)
+- [LocalePrefix](#localeprefix)
+- [EnableLogs](#enablelogs)
+- [TypesData](#typesdata)
+- [surface.CreateFont](#surfacecreatefont)
 
 ## MapID
 
@@ -31,6 +32,15 @@
 **Значение в стандартной версии**: `false`
 
 **Описание**: Если установлено значение `false`, скрипты будут выводить сообщение об ошибке в случае неправильной настройки какого-либо `quest_text` при его активации. При значении `true` сообщения об ошибке выводиться не будут, но и неправильно настроенный `quest_text` тоже никак не будет реагировать на input'ы. Рекомендуется установить на `false` в период разработки и тестирования, а при релизе заменить на `true`.
+
+
+## EnableNoclip
+
+**Формат**: `true` или `false`
+
+**Значение в стандартной версии**: `true`
+
+**Описание**: Если установлено значение `false`, скрипты будут блокировать включение noclip'а у всех игроков, даже если другие аддоны позволяют это делать
 
 
 ## StripWeapons
