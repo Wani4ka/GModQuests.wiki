@@ -3,6 +3,10 @@
 
 Скрипты предусматривают несколько энтити, которые мапперы могут использовать в Hammer'е для работы.
 
+- [quest_text_toggleable](#quest-text-toggleable)
+- [quest_text_timed](#quest-text-timed)
+- [quest_config](#quest-config)
+
 # quest_text_toggleable
 Этот текст при вызове [ShowToActivator](#showtoactivator) или [ShowToEveryone](#showtoeveryone) будет находиться на экране до тех пор, пока не будет скрыт отдельным вызовом [HideFromActivator](#hidefromactivator) или [HideFromEveryone](#hidefromeveryone).
 
@@ -10,7 +14,28 @@
 
 В примере выше при нажатии на кнопку вызывается [ShowToEveryone](#showtoeveryone) у определенного `quest_text_toggleable`. Однако кнопка не отжимается самостоятельно, для этого нужно снова с ней взаимодействовать. При этом при отжатии кнопки вызывается [HideFromEveryone](#hidefromeveryone) у того же `quest_text_toggleable`.
 
+* [Свойства](#Свойства)
+* [Флаги](#Флаги)
+* [Inputs](#inputs)
+
 ## Свойства
+- [Localization Keys](#localization-keys)
+- [Fade in](#fade-in)
+- [Multiline Fade-In Style](#multiline-fade-in-style)
+- [Fade-In Delay](#fade-in-delay)
+- [Fade out](#fade-out)
+- [Multiline Fade-Out Style](#multiline-fade-out-style)
+- [Fade-Out Delay](#fade-out-delay)
+- [Type Name](#type-name)
+- [Margin Left](#margin-left)
+- [Margin Top](#margin-top)
+- [Margin Right](#margin-right)
+- [Margin Bottom](#margin-bottom)
+- [Font Name](#font-name)
+- [Font Size](#font-size)
+- [Font Weight](#font-weight)
+- [Horizontal Alignment of Lines](#horizontal-alignment-of-lines)
+- [Text Color](#text-color)
 
 ### Localization Keys
 **(Обязательно)** Через запятую перечислите ключи локализации, которые нужно отобразить на экране. Каждый отдельный ключ будет выведен в отдельной строке. Чтобы вставить пустую строку, вставьте вместо названия ключа токен `[$nl]`.
@@ -129,6 +154,11 @@ ps.text_1_4
 - [ ] **Add a strike through**: зачеркивает строки текста
 
 ## Inputs
++ [ShowToActivator](#showtoactivator)
++ [ShowToEveryone](#showtoeveryone)
++ [HideFromActivator](#hidefromactivator)
++ [HideFromEveryone](#hidefromeveryone)
+
 ### ShowToActivator
 Показывает текст с соответствующей анимацией активатору, то есть тому, кто запустил текущую I/O цепочку. Например, игрок A активирует триггер, который нажимает на кнопку, которая нажимает на другую кнопку, ..., которая вызывает этот Input. Сколько бы элементов в цепочке не было задействовано, активатором будет считаться игрок A.
 
@@ -144,7 +174,11 @@ ps.text_1_4
 # quest_text_timed
 Имеет те же Свойства, Флаги и Inputs, что и [quest_text_toggleable](#quest_text_toggleable). Также имеет дополнительные Свойства:
 
+* [Свойства](#Свойства-1)
+
 ## Свойства
++ [Length](#length)
++ [Show in Logs](#show-in-logs)
 
 ### Length
 Это число с плавающей точкой обозначает количество секунд, в течение которого строки текста будут полностью видны. Отсчет этого времени начинается для каждой строки после того, как она была полностью показана (то есть непрозрачность становится равна *231*). По истечении этого времени строка сама начнет исчезать.
@@ -162,6 +196,9 @@ ps.text_1_4
 # quest_config
 Довольно мощный инструмент, позвооляющий изменять или отключать некоторые стандартные функции Garry's Mod, как на постоянной основе, так и на время при каких-то условиях.
 
+* [Additivity](#additivity)
+* [Свойства](#Свойства-2)
+
 ## Additivity
 Это своего рода предисловие, цель которого -- объяснить, почему вместе с обычными "Enable/Disable" в логических значениях присутствует также третий вариант, "Do not change".
 
@@ -172,6 +209,17 @@ ps.text_1_4
 Среди свойств встречаются также те, которые принимают числовые значения. В них под "Do not change" подразумевается значение *-1*. То есть, если вы не хотите изменять числовое значение, то просто оставьте в соответствующем свойстве *-1*.
 
 ## Свойства
++ [Apply on Map Load](#apply-on-map-load)
++ [Flashlight](#flashlight)
++ [Damage](#damage)
++ [Fall Damage](#fall-damage)
++ [Player Walk Speed](#player-walk-speed)
++ [Player Slow Walk Speed](#player-slow-walk-speed)
++ [Player Run Speed](#player-run-speed)
++ [Player Ladder Climb Speed](#player-ladder-climb-speed)
++ [Player Crouch Speed](#player-crouch-speed)
++ [Player Jump Power](#player-jump-power)
++ [Health Status](#health-status)
 
 ### Apply on Map Load
 Если установлен в *Yes*, то данный конфиг автоматически применится на всех игроков при загрузке карты. Никаких дополнительных вызовов Input'а делать для этого не нужно (хотя и не запрещается).
