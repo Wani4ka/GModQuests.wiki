@@ -7,6 +7,7 @@ This page describes in detail each editable parameter in the `lua/autorun/config
 - [Configuration](#configuration)
 	- [MapID](#mapid)
 	- [ShutUp](#shutup)
+	- [EnableNoclip](#enablenoclip)
 	- [StripWeapons](#stripweapons)
 	- [Name](#name)
 	- [Authors](#authors)
@@ -31,6 +32,15 @@ This page describes in detail each editable parameter in the `lua/autorun/config
 **Value in the default version**: `false`
 
 **Description**: If set to `false`, the scripts will display an error message in case of incorrect configuration of any `quest_text` when it is activated. If the value is `true`, error messages will not be displayed, but an incorrectly configured `quest_text` will also not respond to inputs in any way. It is recommended to set it to `false` during development and testing, and replace it with `true` when released.
+
+
+## EnableNoclip
+
+**Type**: `true` or `false`
+
+**Value in the default version**: `true`
+
+**Description**: If set to `false`, the scripts will block noclip from all players, even if other addons allow to turn it on
 
 
 ## StripWeapons
